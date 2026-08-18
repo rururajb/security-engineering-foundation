@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Generated output
+output/*.json
+output/*.csv
+output/*.log
+
+# IDE
+.vscode/
+.idea/
