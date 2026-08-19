@@ -6,7 +6,8 @@ def read_log(path):
 
     with log_path.open("r") as file:
         for line in file:
-            print(line.strip())
+            if "Failed password" in line:
+                print(line.strip())
 
 
 def main():
