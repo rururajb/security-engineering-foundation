@@ -8,7 +8,7 @@ FAILED_PATTERN = re.compile(
             r"Failed password for "
             r"(?:invalid user )?"
             r"(?P<user>\S+) from "
-            r"(?P<ip>\S+)"
+
 )
 
 def read_log(path):
